@@ -824,3 +824,9 @@ Self-tested: DOM assertions for the empty state and the removed phrases, plus de
 - FAQ grouped: About ORQYNE (9) + per-layer groups (17) = 26, all in FAQPage JSON-LD. SEO description + featureList updated; llms.txt updated (layers, agents, steps).
 - Tested: iteration_24 (100% frontend); pill-row nit fixed after.
 - Backlog: Phase 2 per-layer share links/images; Phase 3 periodic orgainse.live wording-change check. Resend key still invalid (pilot/careers emails).
+
+## 2026-12-03 New service: Custom Software and AI Agent Engineering (Phase 1)
+- Services.js: 7th service (id custom-software-ai-agents) 2nd after PMaaS; framing line, detailedInfo.sections (team, sdlc, adlc, visibility, boundaries) rendered in ServicePopup + detail rows; "Seven ways" heading; hero eyebrow, SEO title/description/keywords; new FAQ group (6 Qs) in FAQPage JSON-LD.
+- Also added to Home services list + FAQ, Footer links, SmartCalendar service types, llms.txt, index.html org description/knowsAbout.
+- Tested: iteration_25 (95%; only gaps were pre-existing: popup Book opens Calendly picker, no /smart-calendar?service= redirect).
+- Backlog: Phase 2 first-hand build examples (user to supply); Phase 3 Search Console AI performance review.

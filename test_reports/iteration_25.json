@@ -1,0 +1,27 @@
+{
+  "summary": "Frontend-only test of the new 7th service 'Custom Software and AI Agent Engineering'. Services page: heading 'Seven ways we improve execution', hero eyebrow updated, card is 2nd (order pmaas, custom-software-ai-agents, ai-workflow-transformation, ...), card shows the 3 expected features. The popup opens and shows the framing line, What It Does / Why Choose Us / What You Get, the sections team(2) / sdlc(6) / adlc(7) / visibility(6) / boundaries(3), Key Benefits and the 'Governed with ORQYNE' link to /products. It closes. All 6 other popups open and close. The detail entry shows framing, the same 5 sections with correct item counts, 3 pills and a product link to /products. The FAQ group has 6 questions and all expand. JSON-LD has the Service and the FAQ question 'How are AI agents kept safe?'. The SEO title is updated. Footer deep link goes to /services#custom-software-ai-agents and scrolls to the card (top at 110px). The Home services list and the Home FAQ answer include the service. Smart Calendar lists 'Custom Software & AI Agent Engineering'. /llms.txt contains the service. Mobile 390px: no horizontal overflow on card, popup or detail. Two gaps: the popup CTA never redirects to /smart-calendar (dead code, existing behaviour), and the preview server sends a stale index.html.",
+  "backend_issues": {"critical": [], "minor": []},
+  "frontend_issues": {
+    "ui_bugs": [],
+    "integration_issues": [
+      {"flow": "Popup CTA to /smart-calendar?service=...", "issue": "Services.js handleServiceInquiry (builds the /smart-calendar?service= redirect) is never called or passed to ServicePopup. The popup 'Book a Discovery Call' (service-popup-book-btn-custom-software-ai-agents) calls openCalendly, which opens the host-picker modal (Swarag/Rajesh). So the expected redirect never happens. This is existing behaviour for all services. SmartCalendar.js also ignores the ?service= query param, so visiting /smart-calendar?service=Custom%20Software%20and%20AI%20Agent%20Engineering leaves the select empty. The param also wouldn't match the option label, which uses '&' instead of 'and'.", "affected_selectors": ["service-popup-book-btn-custom-software-ai-agents", "consultation-service-select"]},
+      {"flow": "index.html organisation description/knowsAbout", "issue": "frontend/public/index.html source has the new description and knowsAbout entries ('Custom software and AI agent engineering', 'Agent Development Lifecycle'). The preview dev server still sends the OLD index.html (15206 bytes, no 'agent engineering'). The dev server needs a restart (sudo supervisorctl restart frontend) to show it; a production build would pick it up.", "affected_selectors": []}
+    ],
+    "design_issues": [
+      {"screen": "Services popup mobile 390px", "issues": ["Long description in the sticky gradient popup header takes about 1/3 of the viewport while scrolling (same pattern as other services, more noticeable with this long description)"]}
+    ]
+  },
+  "test_report_links": [],
+  "action_items": [
+    "Optional: if the popup should redirect to /smart-calendar?service=..., wire handleServiceInquiry into ServicePopup, or remove the dead code. Make SmartCalendar read ?service= and map it to the SERVICE_TYPES option ('and' vs '&').",
+    "Restart the frontend dev server so the updated public/index.html is served in preview, then verify.",
+    "Minor: detail pills read 'Information Technology Services Firms' and 'Startups and Growing Businesses' rather than the 'IT Services Firms' and 'Startups' in the brief. Confirm this is intended."
+  ],
+  "critical_code_review_comments": ["Services.js is 920 lines and should be split, e.g. move the services data and FAQ data into a separate data module", "handleServiceInquiry in Services.js is unused dead code"],
+  "updated_files": [],
+  "success_rate": {"backend": "N/A", "frontend": "95%"},
+  "seed_data_creation": "None. No forms submitted.",
+  "retest_needed": false,
+  "should_main_agent_self_test": true,
+  "context_for_next_testing_agent": "Service id is custom-software-ai-agents. Popup test ids: service-popup-framing-*, service-section-*-{team,sdlc,adlc,visibility,boundaries}, product-crosslink-*, service-popup-book-btn-* (opens the host picker, not smart-calendar). Detail test ids: service-detail-*, service-detail-section-*, service-detail-product-*."
+}
