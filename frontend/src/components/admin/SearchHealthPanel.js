@@ -1,4 +1,4 @@
-import React, { useCallback, useEffect, useState } from 'react';
+import React, { useCallback, useEffect, useRef, useState } from 'react';
 import { CheckCircle2, AlertTriangle, RefreshCw, ExternalLink } from 'lucide-react';
 import { api } from '../../lib/api';
 
@@ -57,16 +57,19 @@ const SearchHealthPanel = () => {
   const [report, setReport] = useState(null);
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState('');
+  const runId = useRef(0);
 
   const run = useCallback(async () => {
+    const id = ++runId.current;
     setLoading(true);
     setError('');
     try {
-      setReport(await api.seoHealth(target));
+      const result = await api.seoHealth(target);
+      if (id === runId.current) setReport(result);
     } catch (e) {
-      setError(e.message || 'Could not run the check');
+      if (id === runId.current) setError(e.message || 'Could not run the check');
     } finally {
-      setLoading(false);
+      if (id === runId.current) setLoading(false);
     }
   }, [target]);
 

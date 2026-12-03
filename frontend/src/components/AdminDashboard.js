@@ -85,7 +85,7 @@ const normalizeLead = (item, collectionKey) => {
       break;
     }
     case 'service_inquiries':
-      details = [item.service_type, item.message].filter(Boolean).join(' — ');
+      details = item.message || '';
       break;
     case 'contacts':
     case 'orqyne_pilots':

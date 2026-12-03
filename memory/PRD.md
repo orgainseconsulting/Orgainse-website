@@ -830,3 +830,11 @@ Self-tested: DOM assertions for the empty state and the removed phrases, plus de
 - Also added to Home services list + FAQ, Footer links, SmartCalendar service types, llms.txt, index.html org description/knowsAbout.
 - Tested: iteration_25 (95%; only gaps were pre-existing: popup Book opens Calendly picker, no /smart-calendar?service= redirect).
 - Backlog: Phase 2 first-hand build examples (user to supply); Phase 3 Search Console AI performance review.
+
+## 2026-12-03 AI SEO rollout + Admin updates
+- Visible "In short" summaries (components/seo/PageAnswers.js AISummary, data/pageAnswers.js) on all 13 public pages; blog post excerpt and newsletter excerpt tagged ai-summary; visible FAQs + FAQPage JSON-LD added to About, Contact, AI Assessment, ROI, Smart Calendar, Blog, Newsletter, Careers.
+- Meta descriptions trimmed to ≤165 chars; blog/newsletter titles tidied; Home/About wording tightened.
+- Share shims (/blog/:slug, /newsletter/:slug, /careers/:slug) now inject crawlable article/job body (api/_crawl-body.js); index.js uses createRoot when [data-shim-content].
+- Admin: new Search Health section (api/_handlers/seo-health.js, admin-only; targets this site or www.orgainse.com); Service Inquiries filter by service; contact.js now stores service_name as service_type (was being dropped); pilot details show team size + operating experience.
+- Tested: iteration_26 (100%); minor fixes after (Accept header, Page loads check, robust meta parsing, stale-run guard, javascript: href strip, duplicate service text).
+- Note: sidecar.mjs does not hot-reload; after API changes run `pkill -f sidecar.mjs; sudo supervisorctl restart backend`.

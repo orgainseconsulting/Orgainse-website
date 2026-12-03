@@ -1,0 +1,39 @@
+{
+  "summary": "Tested the AI SEO rollout and the Admin updates, backend and frontend. Backend: 20/20 pytest tests pass. They cover the prerendered build (each of the 13 pages has exactly one ai-summary; exactly one FAQPage on 11 pages and none on privacy/terms), POST /api/contact Service Inquiry storing service_type (checked through GET /api/admin), the pilot team_size and operating_experience fields, and /api/seo-health (401 with no token or a bad token, 405 on POST, 13 pages in the response for both targets, base is www.orgainse.com for live). Frontend at 1920px: all 13 public pages show one 'In short' block, and every page except privacy/terms has exactly one FAQPage JSON-LD in the DOM. All 8 new page-faq-{id} sections render with the expected item counts, and the first question opens and closes. The Newsletter summary sits on the dark hero and is readable (blue-300 label, slate-300 text). At 390px nothing scrolls sideways on any page, and the ROI form, Smart Calendar form, Start Assessment and newsletter Subscribe all render. Admin: the Service Inquiries filter lists the service names with counts and filters correctly (3, 2 and 1 rows). The pilot details panel shows Team size and Operating experience. Careers loads its analytics with no errors. Search Health runs a check on its own, shows a summary and 13 page rows with scores, switches to the live target and refreshes (the timestamp updates). No JavaScript page errors anywhere.",
+  "backend_issues": {
+    "critical": [],
+    "minor": [
+      {"endpoint": "/api/seo-health?target=current", "issue": "checkPage fetches without an 'Accept: text/html' header. The preview ingress sends such requests to the backend, which returns 404 {\"detail\":\"Not Found\"} for every path except '/'. I confirmed this with curl: the same URL returns 404 without Accept and 200 with Accept: text/html. So in preview, 'This site' reports 12 pages failing everything, but it is really checking a 404 JSON body. The response's status field is never shown or used as a check. Fix: send Accept: text/html, and add a 'Page loads' check that fails when status != 200."},
+      {"endpoint": "/api/seo-health", "issue": "The meta description and og:image regexes require name/property to come before content and use [^\"']*, so a description containing an apostrophe is cut short. The current build has none, but CMS or SEO fields could."},
+      {"endpoint": "api/_crawl-body.js", "issue": "clean() only strips script/style/iframe and on* handlers; javascript: hrefs are not removed. The content is admin-authored, so the risk is low."}
+    ]
+  },
+  "frontend_issues": {
+    "ui_bugs": [],
+    "integration_issues": [
+      {"flow": "Search Health target switch", "issue": "There is no abort or stale-response guard in run(). If you switch target while a check is still running, a slower earlier response can overwrite the newer one and show the wrong report.", "affected_selectors": ["search-health-target-live", "search-health-target-current"]}
+    ],
+    "design_issues": [
+      {"screen": "Admin > Service Inquiries table", "issues": ["The Details column shows the service name twice: once as the pill and again in the details text ('PMaaS — TEST ui'), because getDetails joins service_type into the text."]},
+      {"screen": "Admin > Search Health", "issues": ["A failing check shows no HTTP status, so a 404 page just looks like 'Title: Missing' etc."]}
+    ]
+  },
+  "test_report_links": ["/app/backend/tests/test_ai_seo_iter26.py", "/app/test_reports/pytest/pytest_iter26.xml"],
+  "action_items": [
+    "seo-health.js checkPage: add headers Accept: text/html, and add a 'Page loads' check (fail when r.status != 200) so the preview/current target gives meaningful results",
+    "Live site (www.orgainse.com) still shows old, longer meta descriptions (179-248 chars, over the 170 limit) on Home, About, Services, Products, Contact, AI Assessment and Careers, and has no summaries or page FAQs. The new build values are 136-163 chars, so republishing should fix it; check the live target again after publishing",
+    "Optional: remove the duplicate service name from the Service Inquiries details text, and guard SearchHealthPanel against stale responses"
+  ],
+  "critical_code_review_comments": [
+    "AdminDashboard.js is 873 lines, over the 700-line guideline; consider extracting the leads table/tab renderer",
+    "Services.js handleServiceInquiry posts email '' to /api/contact, which always returns 400 (existing dead path, also noted in iteration 25)",
+    "serviceFilter is not reset when leads are deleted or refreshed. If the selected service no longer exists, the dropdown keeps a value that has no option; minor"
+  ],
+  "updated_files": ["/app/backend/tests/test_ai_seo_iter26.py"],
+  "success_rate": {"backend": "100% (20/20)", "frontend": "100% of requested flows; minor issues noted"},
+  "seed_data_creation": "Created 4 temporary TEST_ service inquiries and 4 temporary TEST_ ORQYNE pilot leads. All were deleted by id through /api/admin-delete (deleteType=single, leadId=...), and I checked that 0 service inquiries and 0 TEST_ pilot leads remain. No real data was touched.",
+  "retest_needed": false,
+  "should_main_agent_self_test": true,
+  "context_for_next_testing_agent": "admin-delete takes the param 'leadId' (not 'id'). Preview DB has no published blog/newsletter/jobs, so the injected crawl body on share pages (/blog/:slug etc.) and the Search Health item rows were NOT tested. In preview, /api/seo-health?target=current gets 404 for non-root paths because it sends no Accept: text/html header. Admin details labels are uppercased with CSS, so match text case-insensitively.",
+  "rca of the issue": "Search Health 'This site' failing everything in preview: the server-side fetch in api/_handlers/seo-health.js sends no Accept: text/html header. The preview ingress routes requests without text/html Accept to FastAPI, which returns 404 JSON. Mitigation: add the Accept header and surface status != 200 as a check."
+}

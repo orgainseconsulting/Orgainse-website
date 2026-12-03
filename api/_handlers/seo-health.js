@@ -16,16 +16,21 @@ const PAGES = [
 const NO_FAQ = new Set(['/privacy', '/terms']);
 
 const pick = (html, re) => (html.match(re) || [])[1] || '';
+const metaContent = (html, attr, name) => {
+  const tag = [...html.matchAll(/<meta\b[^>]*>/gi)].map((m) => m[0]).find((t) => new RegExp(`${attr}=["']${name}["']`, 'i').test(t)) || '';
+  return (tag.match(/content="([^"]*)"/i) || tag.match(/content='([^']*)'/i) || [])[1] || '';
+};
 const decode = (s) => s.replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&lt;/g, '<').replace(/&gt;/g, '>');
 
-function checkHtml(html, path) {
+function checkHtml(html, path, status) {
   const title = decode(pick(html, /<title[^>]*>([\s\S]*?)<\/title>/i).trim());
-  const description = decode(pick(html, /<meta[^>]+name=["']description["'][^>]+content=["']([^"']*)["']/i));
+  const description = decode(metaContent(html, 'name', 'description'));
   const canonical = pick(html, /<link[^>]+rel=["']canonical["'][^>]+href=["']([^"']*)["']/i);
-  const ogImage = pick(html, /<meta[^>]+property=["']og:image["'][^>]+content=["']([^"']*)["']/i);
+  const ogImage = metaContent(html, 'property', 'og:image');
   const types = [...html.matchAll(/<script[^>]+application\/ld\+json[^>]*>([\s\S]*?)<\/script>/gi)]
     .flatMap((m) => { try { const d = JSON.parse(m[1]); return (Array.isArray(d) ? d : [d]).map((x) => x['@type']); } catch { return ['(invalid)']; } });
   const checks = [
+    { key: 'status', label: 'Page loads', ok: status === 200, note: `HTTP ${status}` },
     { key: 'title', label: 'Title', ok: title.length >= 10 && title.length <= 70, note: title ? `${title.length} characters` : 'Missing' },
     { key: 'description', label: 'Description', ok: description.length >= 50 && description.length <= 170, note: description ? `${description.length} characters` : 'Missing' },
     { key: 'canonical', label: 'Canonical link', ok: !!canonical, note: canonical || 'Missing' },
@@ -42,10 +47,10 @@ async function checkPage(base, [path, name]) {
   try {
     const ctrl = new AbortController();
     const t = setTimeout(() => ctrl.abort(), 12000);
-    const r = await fetch(`${base}${path}`, { signal: ctrl.signal, headers: { 'User-Agent': 'orgainse-seo-health' } });
+    const r = await fetch(`${base}${path}`, { signal: ctrl.signal, headers: { 'User-Agent': 'orgainse-seo-health', Accept: 'text/html' } });
     clearTimeout(t);
     const html = await r.text();
-    return { path, name, status: r.status, ...checkHtml(html, path) };
+    return { path, name, status: r.status, ...checkHtml(html, path, r.status) };
   } catch (e) {
     return { path, name, status: 0, title: '', checks: [{ key: 'fetch', label: 'Page loads', ok: false, note: e?.name === 'AbortError' ? 'Timed out' : 'Could not load' }] };
   }
