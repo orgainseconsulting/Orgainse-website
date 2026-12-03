@@ -26,6 +26,7 @@ const socialLinks = [
 
 const SERVICE_LINKS = [
   ["Project Management as a Service (PMaaS)", "pmaas"],
+  ["Custom Software and AI Agent Engineering", "custom-software-ai-agents"],
   ["Artificial Intelligence and Workflow Transformation", "ai-workflow-transformation"],
   ["Delivery and Operational Governance", "delivery-governance"],
   ["ORQYNE Implementation and Adoption", "orqyne-implementation"],

@@ -58,6 +58,11 @@ const ServicePopup = ({
               <h2 className="text-2xl font-bold mb-2">
                 {service.title}
               </h2>
+              {service.detailedInfo?.framing && (
+                <p className="text-xs font-semibold uppercase tracking-[0.14em] text-white/80 mb-2" data-testid={`service-popup-framing-${service.id}`}>
+                  {service.detailedInfo.framing}
+                </p>
+              )}
               <p className="text-white/90 text-sm">
                 {service.description}
               </p>
@@ -172,6 +177,27 @@ const ServicePopup = ({
                             </ul>
                           </div>
                         )}
+                      </div>
+                    )}
+
+                    {service.detailedInfo.sections && (
+                      <div className="grid md:grid-cols-2 gap-4" data-testid={`service-sections-${service.id}`}>
+                        {service.detailedInfo.sections.map((sec) => (
+                          <div key={sec.id} data-testid={`service-section-${service.id}-${sec.id}`} className="rounded-xl border border-slate-200 bg-white p-5">
+                            <h4 className="text-sm font-extrabold uppercase tracking-wider text-slate-700 mb-2">{sec.heading}</h4>
+                            {sec.body && <p className="text-slate-700 text-sm leading-relaxed mb-2">{sec.body}</p>}
+                            {sec.items && (
+                              <ul className="space-y-1.5">
+                                {sec.items.map((item) => (
+                                  <li key={item} className="flex items-start gap-2 text-sm text-slate-700 leading-relaxed">
+                                    <span className="mt-[7px] h-1.5 w-1.5 rounded-full bg-slate-400 flex-shrink-0" />
+                                    {item}
+                                  </li>
+                                ))}
+                              </ul>
+                            )}
+                          </div>
+                        ))}
                       </div>
                     )}
 

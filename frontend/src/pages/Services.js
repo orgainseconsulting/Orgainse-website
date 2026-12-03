@@ -5,6 +5,7 @@ import {
   ArrowRight,
   Brain,
   CheckCircle,
+  Code2,
   Globe,
   Minus,
   Plus,
@@ -36,7 +37,7 @@ const SERVICE_FAQS = [
     questions: [
       {
         question: "What does Orgainse actually do?",
-        answer: "Orgainse helps organisations improve project delivery, workflow visibility, operational governance, and practical Artificial Intelligence adoption. Services include Project Management as a Service, Artificial Intelligence and workflow transformation, delivery and operational governance, ORQYNE implementation and adoption, Artificial Intelligence strategy and readiness, and separately scoped Healthcare Revenue Intelligence Advisory."
+        answer: "Orgainse helps organisations improve project delivery, workflow visibility, operational governance, and practical Artificial Intelligence adoption. Services include Project Management as a Service, custom software and AI agent engineering, Artificial Intelligence and workflow transformation, delivery and operational governance, ORQYNE implementation and adoption, Artificial Intelligence strategy and readiness, and separately scoped Healthcare Revenue Intelligence Advisory."
       },
       {
         question: "What is Project Management as a Service?",
@@ -53,6 +54,35 @@ const SERVICE_FAQS = [
       {
         question: "Who does Orgainse work with?",
         answer: "Primarily Information Technology services firms, software delivery teams, startups, small and medium-sized enterprises, and cross-functional operating teams. Typical buyers are founders, Chief Executive Officers, Chief Operating Officers, delivery leaders, project leaders, operations heads, and business owners."
+      }
+    ]
+  },
+  {
+    category: "Custom Software and AI Agents",
+    questions: [
+      {
+        question: "What does Orgainse build?",
+        answer: "Orgainse builds custom software, internal platforms, AI agents, workflow automations and agentic platforms around how your organisation actually works. Each build is scoped in writing, with success measures agreed before work begins."
+      },
+      {
+        question: "What is the Agent Development Lifecycle?",
+        answer: "It is the set of steps Orgainse follows when building an AI agent: define the agent's job and boundaries, agree its data and tool access, build it, evaluate it against test cases, set human approval gates, release it in stages, then monitor and improve it. Custom software follows the Software Development Lifecycle (SDLC), also called the Application Development Lifecycle: discovery and requirements, design and architecture, build, testing, release and support."
+      },
+      {
+        question: "Do you work with our in-house team?",
+        answer: "Yes. The way of working is chosen per engagement. Orgainse can build alongside your people and hand over the code, agents and documentation, or build and then stay on to run and improve what was built."
+      },
+      {
+        question: "Who owns the code and agents?",
+        answer: "Ownership is agreed in writing during scoping, together with handover and support terms. Where the engagement includes handover, you receive the code, agents and documentation."
+      },
+      {
+        question: "How do we see progress?",
+        answer: "Every engagement is managed in ORQYNE, Orgainse's delivery governance platform. Your team sees sprints and backlog, RAID (Risks, Assumptions, Issues and Dependencies), change requests, decisions, approvals and delivery health in one place, during the build and after it."
+      },
+      {
+        question: "How are AI agents kept safe?",
+        answer: "Each agent has a defined job, agreed data and tool access, evaluation against test cases and human approval gates. Agents prepare work and wait for a person to approve material actions, and they are released in stages and monitored. AI output can be incomplete or incorrect, so material decisions keep human review."
       }
     ]
   },
@@ -188,6 +218,93 @@ const Services = () => {
         href: "/products",
         label: "Delivered with ORQYNE",
         tagline: "Run the engagement in a governed workspace with projects, RAID registers, decisions and reporting in one place. See the platform →"
+      }
+    },
+    {
+      id: 'custom-software-ai-agents',
+      title: "Custom Software and AI Agent Engineering",
+      description: "Custom software, AI agents and automation built around how your organisation actually works. Orgainse designs and builds software, AI agents, workflow automations and agentic platforms using Software Development Lifecycle (SDLC), Application Development Lifecycle and Agent Development Lifecycle practices, working with your team. Every build is managed in ORQYNE, so you see progress, risks, decisions and approvals in one place.",
+      features: [
+        "Custom software and internal platforms",
+        "AI agents, automations and agentic platforms",
+        "SDLC and Agent Development Lifecycle delivery",
+        "Governed in ORQYNE with visibility for your team"
+      ],
+      icon: Code2,
+      keywords: "custom software development, AI agent development, agentic platform development, workflow automation, Software Development Lifecycle, Agent Development Lifecycle, governed software delivery",
+      gradient: "from-blue-600 to-violet-600",
+      detailedInfo: {
+        framing: "Governed software and agentic platform delivery",
+        whatItDoes: "Orgainse designs and builds custom software, AI agents, workflow automations and agentic platforms around how your organisation actually works, not around a generic template.",
+        whyChooseUs: "The build is governed from day one rather than tracked in a separate tool. Scope, risks, changes, decisions and approvals live in the same workspace your team can see. AI agents prepare work and wait for a person to approve material actions.",
+        whatYouGet: "An agreed scope and success measures, working software or agents, test evidence, documentation, approval points for AI actions, and handover or ongoing support as agreed.",
+        sections: [
+          {
+            id: "team",
+            heading: "How we work with your team",
+            body: "Chosen per engagement.",
+            items: [
+              "Build alongside your people, then hand over the code, agents and documentation",
+              "Build, then stay on to run and improve what was built"
+            ]
+          },
+          {
+            id: "sdlc",
+            heading: "SDLC and Application Development Lifecycle",
+            body: "Used for custom software and internal platforms.",
+            items: ["Discovery and requirements", "Design and architecture", "Build", "Testing", "Release", "Support"]
+          },
+          {
+            id: "adlc",
+            heading: "Agent Development Lifecycle",
+            body: "Used for AI agents, automations and agentic platforms.",
+            items: [
+              "Define the agent's job and boundaries",
+              "Agree data and tool access",
+              "Build",
+              "Evaluate against test cases",
+              "Set human approval gates",
+              "Release in stages",
+              "Monitor and improve"
+            ]
+          },
+          {
+            id: "visibility",
+            heading: "Visibility and governance",
+            body: "Every engagement is managed in ORQYNE. During the build and after it, you see these in one place. ORQYNE can stay on as your management tool after go-live.",
+            items: [
+              "Sprints and backlog",
+              "RAID (Risks, Assumptions, Issues and Dependencies)",
+              "Change requests",
+              "Decisions",
+              "Approvals",
+              "Delivery health"
+            ]
+          },
+          {
+            id: "boundaries",
+            heading: "Boundaries",
+            items: [
+              "No guaranteed timelines or outcomes; success measures are agreed before work begins",
+              "Technology choices are agreed during scoping",
+              "AI output needs human review for material decisions"
+            ]
+          }
+        ],
+        benefits: [
+          "Software and agents shaped around your real workflows",
+          "One governed workspace for the build, not a separate tracker",
+          "Lifecycle practices matched to what is being built",
+          "Human approval gates before AI takes material actions",
+          "Your team sees progress, risks and decisions as they happen",
+          "A clear choice between handover and ongoing support"
+        ],
+        industries: ["Information Technology Services Firms", "Software Delivery Teams", "Startups and Growing Businesses"]
+      },
+      productLink: {
+        href: "/products",
+        label: "Governed with ORQYNE",
+        tagline: "Sprints, RAID, change requests, decisions and approvals for your build, visible in one workspace. See the platform →"
       }
     },
     {
@@ -421,10 +538,10 @@ const Services = () => {
   return (
     <div className="min-h-screen">
       <SEOHead
-        title="PMaaS, PMO and Delivery Governance Services | Orgainse"
-        description="Outsourced project management (PMaaS), PMO setup, delivery and operational governance, workflow transformation, AI readiness and ORQYNE implementation, scoped for teams worldwide."
+        title="PMaaS, Custom Software, AI Agents and Delivery Governance | Orgainse"
+        description="Outsourced project management (PMaaS), custom software and AI agent engineering, delivery governance, workflow transformation, AI readiness and ORQYNE implementation, scoped for teams worldwide."
         canonical="https://www.orgainse.com/services"
-        keywords="Project Management as a Service, PMaaS, outsourced PMO, delivery governance for IT services firms, AI adoption for delivery teams, project portfolio management software, healthcare revenue cycle analytics"
+        keywords="Project Management as a Service, PMaaS, outsourced PMO, custom software and AI agent development, Agent Development Lifecycle, delivery governance for IT services firms, AI adoption for delivery teams, project portfolio management software, healthcare revenue cycle analytics"
         structuredData={[
           ...services.map((svc) => ({
             "@context": "https://schema.org",
@@ -456,7 +573,7 @@ const Services = () => {
         <GridBackdrop />
         <div className="relative max-w-7xl mx-auto px-6 lg:px-10 animate-fade-in">
           <h1 data-testid="services-h1" className="inline-flex items-center gap-2 px-3 py-1 rounded-full border border-slate-200 bg-white/70 backdrop-blur-sm text-[11px] font-normal uppercase tracking-[0.18em] text-slate-500 shadow-sm">
-            PMaaS and Outsourced PMO · Delivery Governance · AI Adoption · Revenue Cycle Analytics
+            PMaaS and Outsourced PMO · Custom Software and AI Agents · Delivery Governance · AI Adoption · Revenue Cycle Analytics
           </h1>
 
           <h2 className="mt-6 font-outfit text-4xl sm:text-5xl font-bold leading-[1.06] tracking-[-0.03em] max-w-3xl">
@@ -516,7 +633,7 @@ const Services = () => {
           {/* Section Header */}
           <div className="text-center mb-12 animate-fade-in">
             <h2 className="font-outfit text-3xl sm:text-4xl font-bold tracking-[-0.03em] mb-6 text-slate-900">
-              Six ways we improve execution
+              Seven ways we improve execution
             </h2>
             <p className="text-sm sm:text-base text-slate-600 max-w-3xl mx-auto leading-relaxed">
               Each service can run on its own or as part of a wider engagement. Select any service to see what it
@@ -608,6 +725,9 @@ const Services = () => {
               <article key={svc.id} id={`${svc.id}-details`} className="grid lg:grid-cols-12 gap-6 lg:gap-10 py-10 scroll-mt-32" data-testid={`service-detail-${svc.id}`}>
                 <div className="lg:col-span-4">
                   <h3 className="font-outfit text-xl sm:text-2xl font-bold tracking-[-0.02em] text-slate-900 leading-snug">{svc.title}</h3>
+                  {svc.detailedInfo.framing && (
+                    <p className="mt-2 text-sm font-semibold text-blue-700" data-testid={`service-detail-framing-${svc.id}`}>{svc.detailedInfo.framing}</p>
+                  )}
                   <div className="mt-4 flex flex-wrap gap-2">
                     {svc.detailedInfo.industries.map((ind) => (
                       <span key={ind} className="text-[11px] px-2.5 py-1 rounded-full bg-slate-100 text-slate-600">{ind}</span>
@@ -634,6 +754,22 @@ const Services = () => {
                     <h4 className="font-semibold text-slate-900 mb-2">Why it works</h4>
                     <p>{svc.detailedInfo.whyChooseUs}</p>
                   </div>
+                  {svc.detailedInfo.sections?.map((sec) => (
+                    <div key={sec.id} data-testid={`service-detail-section-${svc.id}-${sec.id}`}>
+                      <h4 className="font-semibold text-slate-900 mb-2">{sec.heading}</h4>
+                      {sec.body && <p>{sec.body}</p>}
+                      {sec.items && (
+                        <ul className="mt-2 space-y-1.5">
+                          {sec.items.map((item) => (
+                            <li key={item} className="flex items-start gap-2">
+                              <CheckCircle className="h-3.5 w-3.5 text-blue-500 mt-1 flex-shrink-0" />
+                              <span>{item}</span>
+                            </li>
+                          ))}
+                        </ul>
+                      )}
+                    </div>
+                  ))}
                   {svc.detailedInfo.rightFit && (
                     <div>
                       <h4 className="font-semibold text-slate-900 mb-2">The right fit</h4>

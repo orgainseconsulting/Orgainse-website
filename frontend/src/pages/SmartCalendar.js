@@ -12,6 +12,7 @@ import SEOHead from '../components/SEOHead';
 
 const SERVICE_TYPES = [
   'Project Management as a Service (PMaaS)',
+  'Custom Software & AI Agent Engineering',
   'Artificial Intelligence & Workflow Transformation',
   'Delivery & Operational Governance',
   'ORQYNE Implementation & Adoption',

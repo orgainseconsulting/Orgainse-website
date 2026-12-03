@@ -1,73 +1,97 @@
-# ORQYNE Products Page: Layers of Intelligence and Content Sync
+# New Service: Custom Software and AI Agent Engineering
 
-The Orgainse Products page gets a new "Layers of Intelligence" section with all nine ORQYNE layers shown as simple cards. The rest of the page is updated to match orgainse.live as it reads today.
+Orgainse adds a seventh service on the Services page, presented the same way as the other six. Orgainse builds custom software, AI agents, automations and agentic platforms using SDLC (Software Development Lifecycle), Application Development Lifecycle and Agent Development Lifecycle practices. Orgainse works with the client's team, and every build runs inside Orgainse's own management tools so the client gets visibility and governance.
 
 ## Who it's for
-- Delivery leaders, PMO heads and business owners comparing ORQYNE on orgainse.com.
-- Search engines and AI answer tools that read the page to describe ORQYNE.
+- Founders, delivery leaders, CTOs and operations heads who need software, AI agents or automations built around their own workflows.
+- IT services firms and software teams that want extra build capacity with governance included.
+- Search engines and AI answer tools that describe what Orgainse offers.
 
 ## Core features and experience
-- **Layers of Intelligence section**: the heading "Nine layers of intelligence, built into IT Services and Canvas Business Management.", followed by nine cards that are all visible at once, with nothing to click:
-  1. Delivery Intelligence
-  2. Money Intelligence
-  3. People Intelligence
-  4. Organisational Intelligence
-  5. Knowledge Intelligence
-  6. Decision Intelligence
-  7. Signal Intelligence
-  8. Meeting & Voice Intelligence
-  9. Governed Agentic Intelligence
-- **What each card shows**: the layer name, its one-line summary from orgainse.live (for example "Shows the effect of a choice before anyone makes it."), and its listed features, each with a short description.
-  - Features marked "Deep Intelligence" on orgainse.live carry the same small tag.
-  - Where orgainse.live says which product a layer or feature belongs to (IT Services, Canvas, or both), the card says so too.
-- **Deep Intelligence note** under the cards: "Features marked Deep Intelligence are part of ORQYNE. Contact Sales for access." The Contact Sales button uses the page's existing sales action.
-- **Key terms**: each layer's glossary terms from orgainse.live (RAID log, earned value, SPI, CPI, EAC, what-if simulation, Signal, watch agent and others). They sit below the cards in one compact glossary.
-- **Wording kept exactly as orgainse.live has it**, including earned value, cost and schedule measures, and "what is likely to happen next". This reverses the earlier rule that kept earned value off the site, but only where orgainse.live itself uses the term.
-- **Updated AI steps**: the four steps become Index, Retrieve, Answer, Approve, with orgainse.live's new descriptions. The AI-error disclaimer stays.
-- **Updated agents list**: the seven current agent cards are replaced with orgainse.live's current six:
-  - IT Services · Client Status Pack
-  - IT Services · RAID Clean-up
-  - IT Services · Change and Vendor Packs
-  - Canvas · Value and Budget Review
-  - Canvas · Story Triage and Org Health
-  - Both · Board Pack, Custom and Watch Agents
+- **Service title**: "Custom Software and AI Agent Engineering".
+  - The other two names you picked are used as supporting wording:
+    - the card description opens with "Custom software, AI agents and automation…"
+    - the detail section uses "Governed software and agentic platform delivery" as its framing line.
+- **Position**: second in the list, right after Project Management as a Service (PMaaS). The heading changes from "Six ways we improve execution" to "Seven ways we improve execution".
+- **Service card** (same design as the others):
+  - a short description and a matching icon
+  - three or four key points:
+    - custom software and internal platforms
+    - AI agents, automations and agentic platforms
+    - SDLC and Agent Development Lifecycle delivery
+    - governed in ORQYNE with visibility for your team
+- **Detail popup and "What each engagement covers" entry**, with the same headings as the other services:
+  - **What it does**: Orgainse designs and builds custom software, AI agents, workflow automations and agentic platforms around how the client's organisation actually works.
+  - **How we work with your team**: chosen per engagement. Either Orgainse builds alongside the client's people and hands over the code, agents and documentation, or Orgainse builds and then stays on to run and improve what was built.
+  - **How it is built**: lifecycle practices fitted to what is being built:
+    - **SDLC / Application Development Lifecycle**: discovery and requirements, design and architecture, build, testing, release, and support.
+    - **Agent Development Lifecycle**: define the agent's job and boundaries, agree data and tool access, build, evaluate against test cases, set human approval gates, release in stages, then monitor and improve.
+  - **Visibility and governance**: every engagement is managed in ORQYNE. The client sees the following in one place, during the build and after it:
+    - sprints and backlog
+    - RAID (Risks, Assumptions, Issues and Dependencies)
+    - change requests
+    - decisions
+    - approvals
+    - delivery health
 
-  The Custom Agents card stays.
-- **Expanded FAQs**: the 9 existing questions stay. orgainse.live's new questions are added, grouped by layer and tagged IT Services, Canvas or Both products. Answers are taken from orgainse.live only.
-- **Search and AI summaries kept consistent**: the page's search data and summary files are updated in the same way:
-  - the page description mentions the nine layers and agents that wait for approval
-  - the FAQ data includes the new questions
-  - the AI-readable site summary lists the nine layers
-  - the Home, Services and About descriptions of ORQYNE are checked for anything the new facts contradict
+    ORQYNE can stay on as the management tool after go-live.
+  - **What you receive**: an agreed scope and success measures, working software or agents, test evidence, documentation, approval points for AI actions, and handover or ongoing support as agreed.
+  - **Why it works**: the build is governed from day one rather than tracked in a separate tool. AI agents prepare work and wait for a person to approve material actions.
+  - **Benefits**: six short points, in the same style as the other services.
+  - **Industry pills**: IT Services Firms, Software Delivery Teams, Startups and Growing Businesses.
+  - **Link to ORQYNE**: "Governed with ORQYNE", linking to the Products page.
+  - **Boundaries**: honest scope lines covering:
+    - no guaranteed timelines or outcomes
+    - technology choices agreed during scoping
+    - AI output needs human review for material decisions
+- **New FAQ group "Custom Software and AI Agents"**, with about six questions answered in plain language:
+  - What does Orgainse build?
+  - What is the Agent Development Lifecycle?
+  - Do you work with our in-house team?
+  - Who owns the code and agents?
+  - How do we see progress?
+  - How are AI agents kept safe?
+- **Everywhere the existing services appear, the new one appears too**:
+  - Services hero line and search data (title, description, keywords, service data, FAQ data)
+  - the "What does Orgainse actually do?" answers on Services and Home
+  - the Home page services list
+  - footer and menu service links, and service choices in contact and booking forms, where they list services
+  - the AI-readable site summary and the site-wide organisation data
+- **Search and AI visibility, following Google's December 2026 guidance for AI Overviews and AI Mode**:
+  - Write original content from Orgainse's own point of view (a governed build approach and real approval gates), not generic lists.
+  - Organise it with clear headings, and keep it accurate and in plain language.
+  - Keep all text visible in the page's HTML so it can be crawled and indexed.
+  - Make sure the search data matches what visitors can see.
+  - Keep page experience and mobile layout unchanged.
+  - Do not use keyword stuffing, duplicate pages or special "AI hacks". Google states these don't help and can count as spam.
+  - Refresh the sitemap and notify Bing and IndexNow on publish, using the setup that already exists.
 
 ## User flow
-1. A visitor reaches the AI knowledge section.
-2. They scroll into Layers of Intelligence and scan all nine cards at once.
-3. They notice the Deep Intelligence tags and read the note, with a Contact Sales option.
-4. They continue to the updated agents, connectors and plans, then the longer FAQ.
-5. They finish at "Bring One Live Project", where they request a guided pilot or start the 7-day trial on orgainse.live.
+1. A visitor opens Services and sees the new card second in the grid.
+2. They tap "Learn More" to read the scope, the ways of working with their team, the lifecycles, and the ORQYNE governance.
+3. Further down, the "What each engagement covers" entry gives the full detail. The new FAQ group answers common questions.
+4. They book a discovery call or send a service inquiry. The inquiry is labelled with the new service name in the Admin Dashboard, as the other services are today.
 
 ## UI/UX feel
-- Matches the current Products page: the same cards, fonts, colours, spacing and gentle entrance animations. There is no new visual style and no 3D.
-- The grid is 3 columns on desktop, 2 on tablet and 1 on phone. Cards are the same height in each row.
-- The Deep Intelligence tag and the product tags are small, quiet pills.
-- The glossary is a collapsed list so it doesn't take over the page.
+- The design is identical to the existing service cards, popup, detail rows and FAQ. There is no new visual style.
+- With seven cards, the 3-column grid ends with one card on the last row. This is accepted to keep the layout unchanged.
 
 ## Implementation phases
 - **Phase 1 (MVP, built now)**:
-  - add the nine-layer cards with their features, tags, Deep Intelligence note and key terms
-  - update the AI steps, agents list and FAQs to match orgainse.live
-  - update the page's search data and the AI-readable summary
-  - notify search engines on publish, the way it is already set up
-- **Phase 2**: each layer card gets its own share link and share image, like the share buttons on orgainse.live.
-- **Phase 3**: a periodic check that flags when orgainse.live wording changes, so the Products page can be refreshed.
+  - Add the new service card, popup content, detail entry and FAQ group on Services.
+  - Update the "Seven ways" heading, the hero line and the Services search data.
+  - Add the service everywhere the existing services are listed: Home, footer, menus and forms where present.
+  - Update the AI-readable summary and the organisation data.
+  - Refresh the sitemap and notify search engines on publish.
+- **Phase 2**: add real, first-hand examples of software or agents Orgainse has built, with client-approved wording and screenshots. Original experience is the strongest signal in Google's guidance. This happens once you supply examples.
+- **Phase 3**: review the Search Console generative AI performance and Insights reports after publishing, then refine the wording for topics where Orgainse is under-represented.
 
 ## Assumptions
-- "Snapshots" means content cards built into the page, not pictures taken from orgainse.live.
-- Wording comes straight from orgainse.live on the day it is built, with no rewriting. Facts that appear only on the deeper layer views (for example People, Organisational, Knowledge, Meeting & Voice and Governed Agentic) are taken from those views on orgainse.live.
-- Every new section uses orgainse.live's own words. This includes earned value and "what is likely to happen next". Nothing else on orgainse.com changes, and no new claims or ranking promises are added.
-- Where orgainse.live tags features or FAQs by product, the cards show the product labels rather than an IT Services / Canvas toggle. That fits the no-clicking choice.
-- The new section goes right after the AI knowledge steps, where orgainse.live places it.
-- The existing guided pilot form, 7-day trial link, plans, controls and closing section stay as they are.
-- No new pages are created. The orgainse.live share links for each layer are not copied in Phase 1.
-- Pilot alert emails stay paused until a working email key is entered. That is a separate item and outside this plan.
+- You selected all three names, so one is the title and the other two appear as supporting wording.
+- "ADLC" covers both meanings: Application Development Lifecycle is shown alongside SDLC, and Agent Development Lifecycle is described in its own right.
+- "Our tools" means ORQYNE, Orgainse's own platform, used to manage and govern each build.
+- No technology brands, programming languages, prices, delivery times or results figures are named.
+- No new pages and no new share card are added. The existing Services share card stays as it is.
+- The new service follows the site's existing rules: no guaranteed outcomes, no "end-to-end" or "leading" claims, and human review for material AI decisions.
+- Rankings cannot be guaranteed. The work improves clarity, crawlability and consistency for search engines and AI tools.
+- Service inquiry emails stay paused until the email service key is fixed. That is a separate item.

@@ -1,6 +1,6 @@
 # Orgainse — full site text
 
-Generated 2026-11-19 from https://www.orgainse.com. Summary: https://www.orgainse.com/llms.txt
+Generated 2026-12-03 from https://www.orgainse.com. Summary: https://www.orgainse.com/llms.txt
 
 ---
 
@@ -41,6 +41,8 @@ Services Built Around Execution, Not Activity
 Start with the business outcome that matters most. Orgainse combines focused advisory, implementation, and operating support so that strategy is translated into visible, repeatable execution.
 Project Management as a Service (PMaaS)
 Add structured project leadership without building a full internal Project Management Office. Orgainse supports planning, governance, reporting cadence, risk and dependency management, stakeholder communication, and executive visibility. ORQYNE can be configured as the shared delivery workspace for the engagement.
+Custom Software and AI Agent Engineering
+Custom software, AI agents and automation built around how your organisation works. Orgainse builds software, AI agents, workflow automations and agentic platforms using SDLC and Agent Development Lifecycle practices, with your team, and manages every build in ORQYNE so you see progress, risks, decisions and approvals in one place.
 Artificial Intelligence and Workflow Transformation
 Identify where Artificial Intelligence, automation, and workflow redesign can remove friction or improve decision quality. We map current processes, identify high-value opportunities, define human approval points, and establish a practical implementation roadmap before technology is introduced.
 Delivery and Operational Governance
@@ -103,7 +105,7 @@ Answers
 Frequently Asked Questions
 Still evaluating? Write to info@orgainse.com or book a discovery call.
 Schedule a Discovery Call
-What does Orgainse do? Orgainse helps organisations improve project delivery, workflow visibility, operational governance, and practical Artificial Intelligence adoption. Services include Project Management as a Service, delivery and workflow transformation, ORQYNE implementation, Artificial Intelligence readiness, and separately scoped advisory engagements.
+What does Orgainse do? Orgainse helps organisations improve project delivery, workflow visibility, operational governance, and practical Artificial Intelligence adoption. Services include Project Management as a Service, custom software and AI agent engineering, delivery and workflow transformation, ORQYNE implementation, Artificial Intelligence readiness, and separately scoped advisory engagements.
 What is Project Management as a Service? Project Management as a Service (PMaaS) gives an organisation access to structured project leadership, governance, reporting, risk management, stakeholder communication, and delivery support without immediately building a full Internal Project Management Office.
 How is Orgainse different from a conventional consulting firm? Orgainse combines advisory, implementation, operating support, and ORQYNE. The engagement is designed to move from recommendation to an operating workflow with defined owners, controls, reporting, and adoption support.
 What is an outsourced PMO? An outsourced Project Management Office (PMO) gives you the governance, reporting cadence, risk and dependency management and portfolio visibility of an internal PMO, delivered by an external partner. Orgainse provides this through Project Management as a Service, scoped to one critical project or a whole delivery portfolio.
@@ -117,12 +119,12 @@ Can Orgainse support a company that already uses Jira, Asana, monday.com, or ano
 
 ---
 
-## PMaaS, PMO and Delivery Governance Services | Orgainse
+## PMaaS, Custom Software, AI Agents and Delivery Governance | Orgainse
 
 URL: https://www.orgainse.com/services
-Summary: Outsourced project management (PMaaS), PMO setup, delivery and operational governance, workflow transformation, AI readiness and ORQYNE implementation, scoped for teams worldwide.
+Summary: Outsourced project management (PMaaS), custom software and AI agent engineering, delivery governance, workflow transformation, AI readiness and ORQYNE implementation, scoped for teams worldwide.
 
-PMaaS and Outsourced PMO · Delivery Governance · AI Adoption · Revenue Cycle Analytics
+PMaaS and Outsourced PMO · Custom Software and AI Agents · Delivery Governance · AI Adoption · Revenue Cycle Analytics
 Services Built Around Execution, Not Activity
 Start with the business outcome that matters most.
 Orgainse combines focused advisory, implementation, and operating support so that strategy is translated into visible, repeatable execution. Engagements are scoped around one measurable problem — a critical project, a growing delivery portfolio, or an organisation-wide workflow issue — and success measures are agreed before work begins.
@@ -130,7 +132,7 @@ Book an Execution Discovery Call Explore ORQYNE
 Information Technology Services and Software
 Startups, Small and Medium-Sized Enterprises
 Healthcare Revenue Intelligence Advisory
-Six ways we improve execution
+Seven ways we improve execution
 Each service can run on its own or as part of a wider engagement. Select any service to see what it covers, what you receive, and where the scope boundaries sit.
 Project Management as a Service (PMaaS)
 Add structured project leadership, effectively an outsourced Project Management Office (PMO), without building a full internal PMO. Orgainse supports planning, governance, reporting cadence, risk and dependency management, stakeholder communication, and executive visibility. ORQYNE can be configured as the shared delivery workspace for the engagement.
@@ -138,6 +140,11 @@ Planning, governance and reporting cadence
 Risk, assumption, issue and dependency management
 Stakeholder communication and executive visibility
 Learn More
+Custom Software and AI Agent Engineering
+Custom software, AI agents and automation built around how your organisation actually works. Orgainse designs and builds software, AI agents, workflow automations and agentic platforms using Software Development Lifecycle (SDLC), Application Development Lifecycle and Agent Development Lifecycle practices, working with your team. Every build is managed in ORQYNE, so you see progress, risks, decisions and approvals in one place.
+Custom software and internal platforms
+AI agents, automations and agentic platforms
+SDLC and Agent Development Lifecycle delivery
 Artificial Intelligence and Workflow Transformation
 Practical Artificial Intelligence adoption for delivery teams. Identify where Artificial Intelligence, automation, and workflow redesign can remove friction or improve decision quality. We map current processes, identify high-value opportunities, define human approval points, and establish a practical implementation roadmap before technology is introduced.
 Current-state process and handoff mapping
@@ -174,6 +181,43 @@ An agreed operating model with defined roles and responsibilities, a reporting c
 Why it works
 The engagement is designed to move from recommendation to an operating workflow. Owners, controls, reporting and escalation paths are defined and then actually run, rather than handed over as a document.
 Delivered with ORQYNE : ORQYNE AI project management and delivery governance software
+Governed software and agentic platform delivery
+Orgainse designs and builds custom software, AI agents, workflow automations and agentic platforms around how your organisation actually works, not around a generic template.
+An agreed scope and success measures, working software or agents, test evidence, documentation, approval points for AI actions, and handover or ongoing support as agreed.
+The build is governed from day one rather than tracked in a separate tool. Scope, risks, changes, decisions and approvals live in the same workspace your team can see. AI agents prepare work and wait for a person to approve material actions.
+How we work with your team
+Chosen per engagement.
+Build alongside your people, then hand over the code, agents and documentation
+Build, then stay on to run and improve what was built
+SDLC and Application Development Lifecycle
+Used for custom software and internal platforms.
+Discovery and requirements
+Design and architecture
+Build
+Testing
+Release
+Support
+Agent Development Lifecycle
+Used for AI agents, automations and agentic platforms.
+Define the agent's job and boundaries
+Agree data and tool access
+Evaluate against test cases
+Set human approval gates
+Release in stages
+Monitor and improve
+Visibility and governance
+Every engagement is managed in ORQYNE. During the build and after it, you see these in one place. ORQYNE can stay on as your management tool after go-live.
+Sprints and backlog
+RAID (Risks, Assumptions, Issues and Dependencies)
+Change requests
+Decisions
+Approvals
+Delivery health
+Boundaries
+No guaranteed timelines or outcomes; success measures are agreed before work begins
+Technology choices are agreed during scoping
+AI output needs human review for material decisions
+Governed with ORQYNE : ORQYNE AI project management and delivery governance software
 Information Technology Services Firms Cross-Functional Operating Teams Startups and Growing Businesses
 We map how work actually moves through your organisation, then identify where Artificial Intelligence, automation, or plain workflow redesign would remove friction or improve the quality of a decision. Technology is introduced only where it improves the operating model.
 A current-state process map, a prioritised list of opportunities with the reasoning behind each, the target workflow with defined approval points, and a sequenced implementation roadmap with success measures agreed before build begins.
@@ -202,7 +246,7 @@ Scope, engagement model, boundaries, and how pricing is determined.
 1
 Scope and Engagement
 What does Orgainse actually do?
-Orgainse helps organisations improve project delivery, workflow visibility, operational governance, and practical Artificial Intelligence adoption. Services include Project Management as a Service, Artificial Intelligence and workflow transformation, delivery and operational governance, ORQYNE implementation and adoption, Artificial Intelligence strategy and readiness, and separately scoped Healthcare Revenue Intelligence Advisory.
+Orgainse helps organisations improve project delivery, workflow visibility, operational governance, and practical Artificial Intelligence adoption. Services include Project Management as a Service, custom software and AI agent engineering, Artificial Intelligence and workflow transformation, delivery and operational governance, ORQYNE implementation and adoption, Artificial Intelligence strategy and readiness, and separately scoped Healthcare Revenue Intelligence Advisory.
 What is Project Management as a Service?
 Project Management as a Service (PMaaS) gives an organisation access to structured project leadership, governance, reporting, risk management, stakeholder communication, and delivery support without immediately building a full internal Project Management Office. It can be scoped to one critical project or to a delivery portfolio.
 What is an outsourced PMO, and when does it make sense?
@@ -212,6 +256,20 @@ Orgainse combines advisory, implementation, operating support, and ORQYNE. The e
 Who does Orgainse work with?
 Primarily Information Technology services firms, software delivery teams, startups, small and medium-sized enterprises, and cross-functional operating teams. Typical buyers are founders, Chief Executive Officers, Chief Operating Officers, delivery leaders, project leaders, operations heads, and business owners.
 2
+Custom Software and AI Agents
+What does Orgainse build?
+Orgainse builds custom software, internal platforms, AI agents, workflow automations and agentic platforms around how your organisation actually works. Each build is scoped in writing, with success measures agreed before work begins.
+What is the Agent Development Lifecycle?
+It is the set of steps Orgainse follows when building an AI agent: define the agent's job and boundaries, agree its data and tool access, build it, evaluate it against test cases, set human approval gates, release it in stages, then monitor and improve it. Custom software follows the Software Development Lifecycle (SDLC), also called the Application Development Lifecycle: discovery and requirements, design and architecture, build, testing, release and support.
+Do you work with our in-house team?
+Yes. The way of working is chosen per engagement. Orgainse can build alongside your people and hand over the code, agents and documentation, or build and then stay on to run and improve what was built.
+Who owns the code and agents?
+Ownership is agreed in writing during scoping, together with handover and support terms. Where the engagement includes handover, you receive the code, agents and documentation.
+How do we see progress?
+Every engagement is managed in ORQYNE, Orgainse's delivery governance platform. Your team sees sprints and backlog, RAID (Risks, Assumptions, Issues and Dependencies), change requests, decisions, approvals and delivery health in one place, during the build and after it.
+How are AI agents kept safe?
+Each agent has a defined job, agreed data and tool access, evaluation against test cases and human approval gates. Agents prepare work and wait for a person to approve material actions, and they are released in stages and monitored. AI output can be incomplete or incorrect, so material decisions keep human review.
+3
 How Engagements Run
 How does an engagement start?
 It starts with a focused discovery session on one important execution problem. We clarify the desired outcome, current workflow, decision owners, operating constraints, and the most practical next step. The recommendation may involve consulting, Project Management as a Service, ORQYNE, a short diagnostic, or no immediate engagement.
@@ -225,7 +283,7 @@ Can Orgainse work with our existing tools?
 Yes. Orgainse can improve the operating model around an existing tool such as Jira, Asana or monday.com, introduce ORQYNE for selected workflows, or assess whether consolidation is justified. The recommendation is based on business fit rather than forced replacement, and integration availability is confirmed during scoping.
 How is Artificial Intelligence introduced safely?
 We map the process first, identify where Artificial Intelligence improves decision quality or removes friction, and define human approval points before anything is built. Artificial Intelligence output may be incomplete or incorrect, so material operational, financial, legal, security, healthcare, or employment decisions retain appropriate human review.
-3
+4
 What is Healthcare Revenue Intelligence Advisory?
 It is an advisory and analytics service that improves visibility into revenue performance, denial patterns, payer behaviour, operating controls, and executive reporting. It works alongside your existing revenue cycle operations and vendors rather than replacing them. Each engagement is separately scoped for data handling, regulatory considerations, and advisory boundaries.
 What is healthcare revenue cycle analytics?
@@ -234,7 +292,7 @@ Who is the right fit for this service?
 Organisations that already have revenue cycle operations in place, internally or through a third party, and need an independent view of what those operations are delivering and where performance can be strengthened through better governance, analytics, or technology readiness.
 What is explicitly not included?
 Orgainse does not provide medical billing or claims submission, medical coding or clinical documentation, accounts receivable follow-up or collections, denial follow-up or appeal submission, payment posting or remittance processing, patient billing, or onshore and offshore revenue cycle staffing. The scope is strictly advisory, analytics, and governance.
-4
+5
 Pricing, Outcomes and Data
 How is pricing determined?
 Pricing depends on scope, engagement duration, the services involved, the operating support required, and — where ORQYNE is included — users, enabled modules, implementation requirements, Artificial Intelligence usage model, and integration scope. Final scope and commercial terms are confirmed in writing before work begins.
@@ -420,119 +478,123 @@ Nine layers of intelligence, built into IT Services and Canvas Business Manageme
 01
 Delivery Intelligence
 Knows how the work is going and what is likely to happen next.
-Projects, sprints and RAID IT Services
+Projects, sprints and RAID
+IT Services
 Cited answers across projects, sprints, risks, assumptions, issues and dependencies (RAID), change requests, vendors and earned value.
-Client status pack IT Services Deep Intelligence
+Client status pack
+IT Services Deep Intelligence
 An agent gathers tasks, RAID, change requests and earned value and drafts the monthly pack for the project manager to approve.
-RAID clean-up IT Services Deep Intelligence
+RAID clean-up
 An agent finds entries with no owner, past their target date or untouched for weeks, and prepares fixes for each owner to approve.
-Change-request impact pack IT Services Deep Intelligence
+Change-request impact pack
 An agent drafts the effect of a change request on scope, dates and cost.
-Stories, goals and decisions Canvas
+Stories, goals and decisions
+Canvas
 Cited answers across stories, goals, decisions and the people working on them.
-Story triage Canvas Deep Intelligence
+Story triage
+Canvas Deep Intelligence
 An agent finds stories with no owner, overdue or stalled, and prepares fixes for approval.
 02
 Money Intelligence
 Connects the work to budgets, cost, revenue and value.
-Cost and margin IT Services
+Cost and margin
 Earned value, cost performance and estimate at completion for each project.
-Vendor renewal brief IT Services Deep Intelligence
+Vendor renewal brief
 An agent drafts a brief for vendor contracts renewing in the next 60 days.
-Budgets and verified value Canvas
+Budgets and verified value
 Each unit's budget shown next to the value its people have verified, with units that are over-allocated flagged.
-Value and budget review Canvas Deep Intelligence
+Value and budget review
 An agent drafts the monthly value and budget review and its follow-up requests.
 03
 People Intelligence
 Understands who contributes what, and who has room for more.
-Ownership and time IT Services
+Ownership and time
 Ask who owns which tasks, risks and actions, and see the time logged on each project.
-People and Value Canvas
+People and Value
 Contribution claims, verification and scoring, disputes and calibration, goals and recognition, appraisal packs and a Value Map.
-Capacity forecasts Canvas
+Capacity forecasts
 People-time available set against planned work.
-Self-service profiles Canvas
+Self-service profiles
 People update their own profile details, and each change waits for approval.
 04
 Organisational Intelligence
 Knows how the organisation is structured and who decides.
-Owners and approvers IT Services
+Owners and approvers
 Changes and agent drafts go to the record owner or a workspace admin, as each workspace chooses.
-Organisation Structure Canvas
+Organisation Structure
 Units, positions, people, reporting and dotted lines, history, imports and legal entities.
-Approval routing Canvas
+Approval routing
 Requests routed by decision rights and spending limits, with escalation and temporary covers when an approver is away.
-Future plans and health checks Canvas
+Future plans and health checks
 Future structure plans and organisation health checks.
-Organisation health action plan Canvas Deep Intelligence
+Organisation health action plan
 An agent turns health-check findings into an action plan for approval.
 05
 Knowledge Intelligence
 Finds the right information and answers with sources.
-Where to ask IT Services
+Where to ask
 Ask from the IT agents hub or from any project.
-Canvas Copilot Canvas
+Canvas Copilot
 Ask across stories, departments, organisation structure, files, meetings and chat.
-Cited answers Both products
+Cited answers
+Both products
 Plain-language questions answered with links to their sources, searching by meaning and exact words, using only records the person may see, and saying when information is missing, out of date or contradictory. Follow-up questions keep their context.
-Project files Both products
+Project files
 Any file type up to 100 MB, folders, version history and in-browser previews of PDFs and images, with file contents searchable.
-Company Brain Both products Deep Intelligence
+Company Brain
+Both products Deep Intelligence
 Answers follow links between related records, show the path they took and check every claim and number against the sources.
-Outside tools Both products Deep Intelligence
+Outside tools
 Agents read connected tools such as Slack, Teams, Notion, Jira and GitHub.
-Learns per workspace Both products Deep Intelligence
+Learns per workspace
 Team terms, corrections and house styles. An admin approves each one and can undo it. Nothing is shared between customers.
 06 Deep Intelligence
 Decision Intelligence
 Shows the effect of a choice before anyone makes it.
-What-ifs IT Services Deep Intelligence
+What-ifs
 A project slips, a vendor is lost, sprint scope changes, prices or revenue change, or the rate card changes.
-Goal planning IT Services Deep Intelligence
+Goal planning
 Plan towards a margin target or a finish date, comparing options such as raising prices, cutting delivery cost or renegotiating the lowest-margin work.
-What-ifs Canvas Deep Intelligence
 Someone moves to another unit, a budget changes, an approver is away, a reorganisation from a future structure plan, a hiring plan, or prices change.
-Goal planning Canvas Deep Intelligence
 Plan towards a value target, such as reaching 1.2M in value with no new hires.
-Read-only previews Both products Deep Intelligence
+Read-only previews
 Save several scenarios and compare them side by side. Nothing changes until someone turns a result into a draft for approval.
 07
 Signal Intelligence
 Spots problems early and tells the right person.
-IT Signals IT Services
+IT Signals
 Project slipping, sprint at risk, RAID entry without an owner, scope creep and vendor renewal due.
-Canvas Signals Canvas
+Canvas Signals
 Story at risk, person overloaded, approval bottleneck, budget ahead of value, conflicting decisions and organisation health issues.
-Digests and reports Both products
+Digests and reports
 Each person can mute Signal types, with a weekly digest and scheduled reports.
-Watch agents Both products Deep Intelligence
+Watch agents
 When a new Signal appears, a watch agent prepares its fix and waits for approval. Workspace admins choose which Signal types are watched.
 08
 Meeting & Voice Intelligence
 Brings answers into the conversation.
-Meeting transcripts Both products
+Meeting transcripts
 Recorded meetings are transcribed with the workspace AI key and become searchable sources.
-Voice Ask Both products Deep Intelligence
+Voice Ask
 Hold to speak a question and get a cited answer.
-Live meeting answers Both products Deep Intelligence
+Live meeting answers
 ORQYNE listens to the whole meeting and answers the questions it hears, with sources.
 09
 Governed Agentic Intelligence
 Agents that prepare the work and wait for a person to approve it.
-Ready-made IT agents IT Services Deep Intelligence
+Ready-made IT agents
 Monthly client status pack, RAID clean-up, change-request impact pack, vendor renewal brief and board pack.
-Ready-made Canvas agents Canvas Deep Intelligence
+Ready-made Canvas agents
 Monthly value and budget review, story triage, organisation health action plan and board pack.
-Draft, then approve Both products
+Draft, then approve
 The AI prepares changes as drafts. Nothing happens until an authorised person approves.
-Your own AI key Both products
+Your own AI key
 Use your own AI key. ORQYNE's backup AI is used only if you allow it.
-Custom agents Both products Deep Intelligence
+Custom agents
 Workspace admins build their own jobs.
-Approvals anywhere Both products Deep Intelligence
+Approvals anywhere
 Approve from the Approvals inbox, an email or a notification, after signing in.
-Outside-tool posts Both products Deep Intelligence
+Outside-tool posts
 Posts that agents prepare for Slack, Teams, Notion, Jira or GitHub wait for an admin's approval.
 Deep Intelligence, part of ORQYNE Features marked Deep Intelligence are part of ORQYNE. Contact Sales for access.
 Contact Sales

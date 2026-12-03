@@ -5,6 +5,7 @@ import {
   ArrowRight,
   ArrowUpRight,
   Brain,
+  Code2,
   Building2,
   ChevronDown,
   ClipboardList,
@@ -46,6 +47,11 @@ const SERVICES = [
     icon: ClipboardList,
     title: "Project Management as a Service (PMaaS)",
     body: "Add structured project leadership without building a full internal Project Management Office. Orgainse supports planning, governance, reporting cadence, risk and dependency management, stakeholder communication, and executive visibility. ORQYNE can be configured as the shared delivery workspace for the engagement.",
+  },
+  {
+    icon: Code2,
+    title: "Custom Software and AI Agent Engineering",
+    body: "Custom software, AI agents and automation built around how your organisation works. Orgainse builds software, AI agents, workflow automations and agentic platforms using SDLC and Agent Development Lifecycle practices, with your team, and manages every build in ORQYNE so you see progress, risks, decisions and approvals in one place.",
   },
   {
     icon: Brain,
@@ -97,7 +103,7 @@ const RESOURCES = [
 const FAQS = [
   {
     q: "What does Orgainse do?",
-    a: "Orgainse helps organisations improve project delivery, workflow visibility, operational governance, and practical Artificial Intelligence adoption. Services include Project Management as a Service, delivery and workflow transformation, ORQYNE implementation, Artificial Intelligence readiness, and separately scoped advisory engagements.",
+    a: "Orgainse helps organisations improve project delivery, workflow visibility, operational governance, and practical Artificial Intelligence adoption. Services include Project Management as a Service, custom software and AI agent engineering, delivery and workflow transformation, ORQYNE implementation, Artificial Intelligence readiness, and separately scoped advisory engagements.",
   },
   {
     q: "What is Project Management as a Service?",
