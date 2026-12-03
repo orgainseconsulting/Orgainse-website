@@ -6,6 +6,8 @@ import StayTunedBanner from '../components/StayTunedBanner';
 import { newsletterApi } from '../lib/newsletterApi';
 import { api } from '../lib/api';
 import { toast } from 'sonner';
+import { AISummary, PageFAQ } from "../components/seo/PageAnswers";
+import { SUMMARIES, PAGE_FAQS } from "../data/pageAnswers";
 
 const fmt = (iso) => {
   if (!iso) return '';
@@ -111,8 +113,8 @@ const NewsletterIndex = () => {
   return (
     <div className="min-h-screen bg-slate-50">
       <SEOHead
-        title="Orgainse Pulse — Newsletter | Delivery governance briefings"
-        description="The Orgainse Pulse newsletter: fortnightly briefings on delivery execution, governance practice and revenue intelligence — straight from the desk that ships the work."
+        title="Orgainse Pulse Newsletter | Delivery Governance Briefings"
+        description="The Orgainse Pulse newsletter: fortnightly briefings on delivery execution, governance practice and revenue intelligence."
         keywords="Orgainse newsletter, delivery governance newsletter, project execution newsletter, PMaaS newsletter"
         canonical="https://www.orgainse.com/newsletter"
       />
@@ -142,6 +144,7 @@ const NewsletterIndex = () => {
                 </button>
               </form>
               <p className="text-xs text-slate-400 mt-3">Unsubscribe anytime · No spam, ever · ~2-min read per issue</p>
+              <AISummary text={SUMMARIES.newsletter} className="mt-6" dark />
             </div>
             <div className="lg:col-span-5 hidden lg:block">
               <div className="rounded-3xl bg-gradient-to-br from-blue-600 via-blue-500 to-violet-600 p-6 shadow-2xl">
@@ -198,6 +201,7 @@ const NewsletterIndex = () => {
           </div>
         )}
       </section>
+      <PageFAQ faqs={PAGE_FAQS.newsletter} id="newsletter" />
     </div>
   );
 };

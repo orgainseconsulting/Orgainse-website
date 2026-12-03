@@ -79,6 +79,7 @@ export const api = {
     request('/admin-change-password', { method: 'POST', body: { current_password, new_password }, requiresAdmin: true }),
 
   // ----- Lead dashboard -----
+  seoHealth: (target = 'current') => request(`/seo-health?target=${target}`, { requiresAdmin: true }),
   adminDashboard: (page = 1, pageSize = 100) =>
     request(`/admin?page=${page}&page_size=${pageSize}`, { requiresAdmin: true }),
   adminDelete: (params) => {

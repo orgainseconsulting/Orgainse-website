@@ -32,6 +32,8 @@ import SocialShare from "../components/SocialShare";
 import GridBackdrop from "../components/brand/GridBackdrop";
 import OrbitDiagram from "../components/brand/OrbitDiagram";
 import { useCalendly } from "../context/CalendlyContext";
+import { AISummary } from "../components/seo/PageAnswers";
+import { SUMMARIES } from "../data/pageAnswers";
 
 const PROBLEMS = [
   { icon: Eye, title: "Poor Visibility", body: "Leaders cannot quickly see what is on track, what is blocked, what requires a decision, or where delivery is drifting." },
@@ -220,7 +222,7 @@ const Home = () => {
     <div className="min-h-screen bg-white text-slate-900 font-manrope antialiased" data-testid="home-page">
       <SEOHead
         title="Orgainse | Delivery Governance Consulting and PMaaS"
-        description="Delivery consulting, Project Management as a Service (PMaaS) and the ORQYNE platform that turn fragmented work into governed execution. Serving the US, India, UK, Europe, the Middle East and Australia."
+        description="Delivery governance consulting, PMaaS, custom software and AI agents, and the ORQYNE platform, turning fragmented work into visible, governed execution."
         canonical="https://www.orgainse.com/"
         keywords="delivery consulting, Project Management as a Service, PMaaS, delivery governance, execution visibility, workflow transformation, ORQYNE, AI readiness, healthcare revenue intelligence advisory"
         structuredData={structuredData}
@@ -253,11 +255,12 @@ const Home = () => {
               </h2>
 
               <p className="mt-5 text-sm sm:text-base text-slate-600 max-w-2xl leading-relaxed">
-                Orgainse helps Information Technology services companies, software teams, startups, and growing businesses move from disconnected tools and reactive reporting to structured, accountable execution. We combine business consulting, Project Management as a Service (PMaaS), workflow transformation, and ORQYNE to help teams establish clearer ownership, stronger governance, reliable reporting, and better-informed decisions.
+                Orgainse helps Information Technology services companies, software teams, startups, and growing businesses move from disconnected tools and reactive reporting to structured, accountable execution. We combine business consulting, Project Management as a Service (PMaaS), custom software and AI agent engineering, workflow transformation, and ORQYNE to help teams establish clearer ownership, stronger governance, reliable reporting, and better-informed decisions.
               </p>
               <p className="mt-4 text-sm sm:text-base text-slate-600 max-w-2xl leading-relaxed">
                 Whether the starting point is one critical project, a growing delivery portfolio, or an organisation-wide workflow problem, we help define the operating model, configure the right systems, and support adoption through execution.
               </p>
+              <AISummary text={SUMMARIES.home} className="mt-6" />
 
               <div className="mt-9 flex flex-wrap items-center gap-3">
                 <button

@@ -121,6 +121,7 @@ const NewsletterIssuePage = () => {
           </div>
           <h1 className="text-4xl sm:text-5xl font-black leading-[1.05] mb-5">{issue.title}</h1>
           {issue.subtitle && <p className="text-xl text-slate-300 leading-relaxed italic">{issue.subtitle}</p>}
+          {issue.excerpt && issue.excerpt !== issue.subtitle && <p className="mt-4 text-base text-slate-300 leading-relaxed" data-testid="ai-summary">{issue.excerpt}</p>}
           <div className="flex items-center gap-5 text-xs text-slate-400 mt-8 pt-6 border-t border-slate-700">
             <span className="inline-flex items-center gap-1.5"><Clock className="h-3.5 w-3.5" />{issue.reading_minutes || 1} min read</span>
             {issue.published_at && <span className="inline-flex items-center gap-1.5"><Calendar className="h-3.5 w-3.5" />Published {fmt(issue.published_at)}</span>}

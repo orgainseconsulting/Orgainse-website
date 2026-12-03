@@ -20,6 +20,8 @@ import { Textarea } from "../components/ui/textarea";
 import { api } from "../lib/api";
 import SEOHead from "../components/SEOHead";
 import { useCalendly } from "../context/CalendlyContext";
+import { AISummary, PageFAQ } from "../components/seo/PageAnswers";
+import { SUMMARIES, PAGE_FAQS } from "../data/pageAnswers";
 
 const Contact = () => {
   const { openCalendly } = useCalendly();
@@ -136,7 +138,7 @@ const Contact = () => {
     <div id="contact" className="min-h-screen">
       <SEOHead
         title="Contact Orgainse | Free 30-Minute Discovery Call"
-        description="Bring one important execution problem to a focused 30-minute discovery call. Offices in Austin and Bengaluru, working with teams in the US, India, UK, Europe, the Middle East and Australia."
+        description="Bring one important execution problem to a free 30-minute discovery call. Offices in Austin and Bengaluru, working with teams worldwide."
         canonical="https://www.orgainse.com/contact"
         keywords="contact Orgainse, book a discovery call, PMaaS enquiry, delivery governance consultation, ORQYNE demo"
         structuredData={{
@@ -185,6 +187,7 @@ const Contact = () => {
             constraints, and the most practical next step. The recommendation may involve consulting,
             Project Management as a Service, ORQYNE, a short diagnostic, or no immediate engagement.
           </p>
+          <AISummary text={SUMMARIES.contact} className="mt-6" />
         </div>
       </section>
 
@@ -525,6 +528,7 @@ const Contact = () => {
           </div>
         </div>
       </section>
+      <PageFAQ faqs={PAGE_FAQS.contact} id="contact" />
     </div>
   );
 };

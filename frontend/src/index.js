@@ -11,7 +11,8 @@ const tree = (
 );
 
 // Prerendered pages ship real HTML in #root; hydrate it instead of wiping it.
-if (container.hasChildNodes()) {
+// Share-shim pages carry plain crawlable content that the app replaces.
+if (container.hasChildNodes() && !container.querySelector("[data-shim-content]")) {
   ReactDOM.hydrateRoot(container, tree);
 } else {
   ReactDOM.createRoot(container).render(tree);

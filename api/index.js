@@ -52,6 +52,7 @@ import authMeHandler from './_handlers/auth/me.js';
 import appSettingsHandler from './_handlers/app-settings.js';
 import blogAdminHandler from './_handlers/blog-admin.js';
 import careersAdminHandler from './_handlers/careers-admin.js';
+import seoHealthHandler from './_handlers/seo-health.js';
 import newsletterAdminHandler from './_handlers/newsletter-admin/index.js';
 
 // Vercel function config:
@@ -147,6 +148,7 @@ export default async function handler(req, res) {
     case 'app-settings': return appSettingsHandler(req, res);
     case 'blog-admin': return blogAdminHandler(req, res);
     case 'careers-admin': return careersAdminHandler(req, res);
+    case 'seo-health': return seoHealthHandler(req, res);
     default: return notFound(res, rawPath);
   }
 }

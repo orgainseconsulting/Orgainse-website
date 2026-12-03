@@ -8,6 +8,8 @@ import { api } from '../lib/api';
 import { openBookingPage } from '../lib/booking';
 import { useCalendly } from '../context/CalendlyContext';
 import SEOHead from '../components/SEOHead';
+import { AISummary, PageFAQ } from "../components/seo/PageAnswers";
+import { SUMMARIES, PAGE_FAQS } from "../data/pageAnswers";
 
 const INDUSTRIES = [
   'IT Services & Software',
@@ -179,6 +181,7 @@ export default function ROICalculator() {
           <p className="text-lg text-slate-600 max-w-2xl mx-auto">
             Model potential time, capacity and cost effects using your own assumptions. A planning scenario, not a guarantee of results.
           </p>
+          <AISummary text={SUMMARIES.roiCalculator} className="mt-6 mx-auto text-left" />
         </div>
 
         <Card className="bg-white/90 backdrop-blur-lg border-0 shadow-xl rounded-2xl">
@@ -278,6 +281,7 @@ export default function ROICalculator() {
           </CardHeader>
         </Card>
       </div>
+      <PageFAQ faqs={PAGE_FAQS.roiCalculator} id="roiCalculator" />
     </div>
   );
 }

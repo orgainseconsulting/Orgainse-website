@@ -12,6 +12,8 @@ import {
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "../components/ui/card";
 import SEOHead from "../components/SEOHead";
 import OrbitDiagram from "../components/brand/OrbitDiagram";
+import { AISummary, PageFAQ } from "../components/seo/PageAnswers";
+import { SUMMARIES, PAGE_FAQS } from "../data/pageAnswers";
 
 const About = () => {
   const values = [
@@ -45,7 +47,7 @@ const About = () => {
     <div className="min-h-screen">
       <SEOHead
         title="About Orgainse | Delivery Consulting, Austin and Bengaluru"
-        description="Orgainse is an execution partner for IT services firms, software teams, startups and growing businesses — combining consulting, Project Management as a Service, workflow transformation and the ORQYNE delivery-governance platform."
+        description="Orgainse is an execution partner in Austin and Bengaluru, combining consulting, PMaaS, workflow transformation and the ORQYNE delivery governance platform."
         canonical="https://www.orgainse.com/about"
         keywords="about Orgainse, delivery execution partner, PMaaS firm, delivery governance consultancy, ORQYNE, Austin Bengaluru consulting"
         structuredData={{
@@ -100,8 +102,9 @@ const About = () => {
 
               <p className="text-sm sm:text-base text-slate-600 leading-relaxed mb-6 max-w-2xl">
                 From our offices in Austin and Bengaluru, we work with clients across the globe — including the
-                United States, India, the United Kingdom and Europe, the Middle East, and Australia and New Zealand. Technology is introduced only where it improves the operating model.
+                United States, India, the United Kingdom and Europe, the Middle East, and Australia and New Zealand. We introduce technology only where it improves the operating model.
               </p>
+              <AISummary text={SUMMARIES.about} className="mb-6" />
               
               <div className="space-y-3">
                 <div className="flex items-center space-x-3">
@@ -428,6 +431,7 @@ const About = () => {
           </div>
         </div>
       </section>
+      <PageFAQ faqs={PAGE_FAQS.about} id="about" />
     </div>
   );
 };

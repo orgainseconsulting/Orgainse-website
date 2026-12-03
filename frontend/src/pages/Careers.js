@@ -9,6 +9,8 @@ import GridBackdrop from '../components/brand/GridBackdrop';
 import JobPopup from '../components/careers/JobPopup';
 import { careersApi } from '../lib/careersApi';
 import { stageStyle } from '../lib/careersTaxonomy';
+import { AISummary, PageFAQ } from "../components/seo/PageAnswers";
+import { SUMMARIES, PAGE_FAQS } from "../data/pageAnswers";
 
 const DISCIPLINES = [
   { icon: Brain, title: 'AI & Machine Learning', body: 'Applied practitioners who can tell the difference between a demo and something a delivery team can depend on every day.' },
@@ -82,7 +84,7 @@ export default function Careers() {
     : 'Careers at Orgainse | Open Roles';
   const seoDescription = selected
     ? (selected.seo_description || selected.summary || `${selected.title} — ${selected.location}. Apply to join Orgainse.`)
-    : 'Join Orgainse — a delivery-execution partner helping IT services firms, software teams and growing businesses turn fragmented work into visible, governed execution. Open roles across AI, engineering, delivery, marketing, sales and revenue analysis.';
+    : 'Join Orgainse in Austin or Bengaluru on a hybrid model. Open roles across AI, engineering, delivery, marketing, sales and revenue analysis.';
 
   return (
     <div className="min-h-screen bg-white">
@@ -146,6 +148,7 @@ export default function Careers() {
             Learning, engineering, delivery and project management, marketing, sales, and revenue
             analysis.
           </p>
+          <AISummary text={SUMMARIES.careers} className="mt-6" />
           <div className="mt-9 flex flex-wrap items-center gap-3">
             <a
               href="#open-roles"
@@ -373,6 +376,7 @@ export default function Careers() {
       </section>
 
       {selected && <JobPopup job={selected} onClose={closeJob} />}
+      <PageFAQ faqs={PAGE_FAQS.careers} id="careers" />
     </div>
   );
 }

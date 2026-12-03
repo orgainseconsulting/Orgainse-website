@@ -135,7 +135,7 @@ const BlogPostPage = () => {
             {post.title}
           </h1>
           {post.excerpt && (
-            <p className="text-lg text-slate-600 leading-relaxed">{post.excerpt}</p>
+            <p className="text-lg text-slate-600 leading-relaxed" data-testid="ai-summary">{post.excerpt}</p>
           )}
           <div className="flex flex-wrap items-center gap-4 text-sm text-slate-500 mt-6 pt-6 border-t border-slate-100">
             <span className="inline-flex items-center gap-1.5">

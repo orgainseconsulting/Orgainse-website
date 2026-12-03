@@ -8,6 +8,7 @@
  * tags swapped in, so the React app still boots and takes over for humans.
  */
 import { MongoClient } from 'mongodb';
+import { injectCrawlBody } from '../_crawl-body.js';
 
 let cachedClient = null;
 async function getDb() {
@@ -115,6 +116,18 @@ export default async function handler(req, res) {
       '</head>',
       `  <script type="application/ld+json" data-job-posting="${esc(slug)}">${JSON.stringify(ld)}</script>\n</head>`,
     );
+    html = injectCrawlBody(html, {
+      kicker: 'Careers at Orgainse',
+      title: job.title,
+      summary: job.summary,
+      facts: [['Location', job.location], ['Employment', job.employment_type], ['Department', job.department]],
+      bodyHtml: [
+        job.about_role ? `<h2>About the role</h2><p>${esc(job.about_role)}</p>` : '',
+        ...[['Responsibilities', job.responsibilities], ['Requirements', job.requirements]]
+          .filter(([, list]) => Array.isArray(list) && list.length)
+          .map(([h, list]) => `<h2>${h}</h2><ul>${list.map((x) => `<li>${esc(x)}</li>`).join('')}</ul>`),
+      ].join(''),
+    });
   }
 
   res.setHeader('Content-Type', 'text/html; charset=utf-8');

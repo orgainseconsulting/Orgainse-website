@@ -7,6 +7,8 @@ import { Badge } from '../components/ui/badge';
 import { api } from '../lib/api';
 import { useCalendly } from '../context/CalendlyContext';
 import SEOHead from '../components/SEOHead';
+import { AISummary, PageFAQ } from "../components/seo/PageAnswers";
+import { SUMMARIES, PAGE_FAQS } from "../data/pageAnswers";
 
 const QUESTIONS = [
   {
@@ -117,7 +119,7 @@ export default function AIAssessmentTool() {
       <div className="min-h-screen bg-gradient-to-br from-slate-50 via-white to-blue-50 py-12">
         <SEOHead
           title="Free Execution Readiness Assessment | Orgainse"
-          description="A five-question directional view of how visible and governed your delivery is today — covering status, reporting reliability, ownership, investment readiness and leadership commitment. Not a certification."
+          description="A free five-question check of how visible and governed your delivery is: status, reporting, ownership, investment and leadership. Directional, not a certification."
           canonical="https://www.orgainse.com/ai-assessment"
           keywords="execution readiness assessment, delivery governance assessment, project visibility assessment, delivery health check"
         />
@@ -183,7 +185,7 @@ export default function AIAssessmentTool() {
     <div className="min-h-screen bg-gradient-to-br from-slate-50 via-white to-blue-50 py-12">
       <SEOHead
         title="Free Execution Readiness Assessment | Orgainse"
-        description="A five-question directional view of how visible and governed your delivery is today — covering status, reporting reliability, ownership, investment readiness and leadership commitment. Not a certification."
+        description="A free five-question check of how visible and governed your delivery is: status, reporting, ownership, investment and leadership. Directional, not a certification."
         canonical="https://www.orgainse.com/ai-assessment"
         keywords="execution readiness assessment, delivery governance assessment, project visibility assessment, delivery health check"
       />
@@ -196,6 +198,7 @@ export default function AIAssessmentTool() {
             Five questions, about three minutes. You get a directional view of where execution visibility
             and governance are strong today and where the gaps are. It is not a certification or an audit.
           </p>
+          <AISummary text={SUMMARIES.aiAssessment} className="mt-6 mx-auto text-left" />
         </div>
 
         <div className="mb-8">
@@ -335,6 +338,7 @@ export default function AIAssessmentTool() {
           </Card>
         )}
       </div>
+      <PageFAQ faqs={PAGE_FAQS.aiAssessment} id="aiAssessment" />
     </div>
   );
 }

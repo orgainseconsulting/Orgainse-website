@@ -24,6 +24,8 @@ import SEOContent from "../components/SEOContent";
 import SEOHead from "../components/SEOHead";
 import GridBackdrop from "../components/brand/GridBackdrop";
 import { useCalendly } from "../context/CalendlyContext";
+import { AISummary } from "../components/seo/PageAnswers";
+import { SUMMARIES } from "../data/pageAnswers";
 
 const BACKEND_URL = (typeof window !== 'undefined' && window.location?.origin)
   ? window.location.origin
@@ -539,7 +541,7 @@ const Services = () => {
     <div className="min-h-screen">
       <SEOHead
         title="PMaaS, Custom Software, AI Agents and Delivery Governance | Orgainse"
-        description="Outsourced project management (PMaaS), custom software and AI agent engineering, delivery governance, workflow transformation, AI readiness and ORQYNE implementation, scoped for teams worldwide."
+        description="PMaaS, custom software and AI agent engineering, delivery governance, workflow transformation, AI readiness and ORQYNE implementation for teams worldwide."
         canonical="https://www.orgainse.com/services"
         keywords="Project Management as a Service, PMaaS, outsourced PMO, custom software and AI agent development, Agent Development Lifecycle, delivery governance for IT services firms, AI adoption for delivery teams, project portfolio management software, healthcare revenue cycle analytics"
         structuredData={[
@@ -591,6 +593,7 @@ const Services = () => {
             problem — a critical project, a growing delivery portfolio, or an organisation-wide workflow issue —
             and success measures are agreed before work begins.
           </p>
+          <AISummary text={SUMMARIES.services} className="mt-6" />
 
           <div className="mt-9 flex flex-wrap items-center gap-3">
             <button

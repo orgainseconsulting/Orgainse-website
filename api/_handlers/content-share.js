@@ -5,6 +5,7 @@
  * and share card. The SPA shell is returned so the React app still boots.
  */
 import { MongoClient } from 'mongodb';
+import { injectCrawlBody } from '../_crawl-body.js';
 
 let cachedClient = null;
 async function getDb() {
@@ -85,7 +86,7 @@ export default async function handler(req, res) {
   try {
     if (slug) {
       doc = await getDb().then((db) => db.collection(kind.col).findOne({ slug, ...kind.filter }, {
-        projection: { _id: 0, title: 1, seo_title: 1, seo_description: 1, excerpt: 1, subtitle: 1, preview_text: 1, author: 1, author_name: 1, published_at: 1, updated_at: 1 },
+        projection: { _id: 0, title: 1, seo_title: 1, seo_description: 1, excerpt: 1, subtitle: 1, preview_text: 1, author: 1, author_name: 1, published_at: 1, updated_at: 1, content_html: 1 },
       }));
     }
   } catch (e) {
@@ -115,6 +116,7 @@ export default async function handler(req, res) {
       publisher: { '@id': `${SITE}/#organization` },
     };
     html = html.replace('</head>', `  <script type="application/ld+json">${JSON.stringify(ld).replace(/</g, '\\u003c')}</script>\n</head>`);
+    html = injectCrawlBody(html, { kicker: kind.label === 'Blog' ? 'Orgainse Blog' : 'Orgainse Pulse', title: doc.title, summary: doc.excerpt || doc.subtitle || doc.seo_description, bodyHtml: doc.content_html });
   }
 
   res.setHeader('Content-Type', 'text/html; charset=utf-8');

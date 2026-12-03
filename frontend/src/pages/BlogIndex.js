@@ -5,6 +5,8 @@ import SEOHead from '../components/SEOHead';
 import StayTunedBanner from '../components/StayTunedBanner';
 import { blogApi } from '../lib/blogApi';
 import { api } from '../lib/api';
+import { AISummary, PageFAQ } from "../components/seo/PageAnswers";
+import { SUMMARIES, PAGE_FAQS } from "../data/pageAnswers";
 
 const formatDate = (iso) => {
   if (!iso) return '';
@@ -129,8 +131,8 @@ const BlogIndexPage = () => {
   return (
     <div className="min-h-screen bg-gradient-to-b from-slate-50 via-white to-blue-50">
       <SEOHead
-        title="Blog — Orgainse | Delivery Execution & Governance Insights"
-        description="Practical, vendor-neutral notes on project delivery, execution visibility, governance practice and revenue intelligence — from the team building Orgainse."
+        title="Orgainse Blog | Delivery Execution and Governance Insights"
+        description="Practical, vendor-neutral notes on project delivery, execution visibility, governance practice and revenue intelligence from Orgainse."
         keywords="delivery governance blog, project management blog, execution visibility, PMaaS, revenue cycle advisory"
         canonical="https://www.orgainse.com/blog"
       />
@@ -147,6 +149,7 @@ const BlogIndexPage = () => {
           <p className="text-base text-slate-600 mt-4 max-w-2xl">
             Field notes on project delivery, execution visibility, governance practice, healthcare revenue intelligence and the long-term shape of work.
           </p>
+          <AISummary text={SUMMARIES.blog} className="mt-6" />
         </div>
       </section>
 
@@ -200,6 +203,7 @@ const BlogIndexPage = () => {
           </div>
         )}
       </section>
+      <PageFAQ faqs={PAGE_FAQS.blog} id="blog" />
     </div>
   );
 };

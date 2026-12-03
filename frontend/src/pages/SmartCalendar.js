@@ -9,6 +9,8 @@ import { api } from '../lib/api';
 import { BOOKING_URL } from '../lib/booking';
 import { useCalendly } from '../context/CalendlyContext';
 import SEOHead from '../components/SEOHead';
+import { AISummary, PageFAQ } from "../components/seo/PageAnswers";
+import { SUMMARIES, PAGE_FAQS } from "../data/pageAnswers";
 
 const SERVICE_TYPES = [
   'Project Management as a Service (PMaaS)',
@@ -145,6 +147,7 @@ export default function SmartCalendar() {
             A focused 30-minute conversation about one execution problem — where status becomes unclear,
             which hand-offs slip, and who owns the decisions.
           </p>
+          <AISummary text={SUMMARIES.smartCalendar} className="mb-6 mx-auto text-left" />
           <div className="inline-flex items-center justify-center gap-3 bg-white/80 rounded-full px-6 py-2 shadow">
             <span className="text-sm text-slate-600">Prefer to pick a time yourself?</span>
             <button
@@ -242,6 +245,7 @@ export default function SmartCalendar() {
           </CardHeader>
         </Card>
       </div>
+      <PageFAQ faqs={PAGE_FAQS.smartCalendar} id="smartCalendar" />
     </div>
   );
 }

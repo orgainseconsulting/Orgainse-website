@@ -37,6 +37,8 @@ import { OrqyneLogo } from "../components/OrqyneLogo";
 import { useCalendly } from "../context/CalendlyContext";
 import { IntelligenceLayers } from "../components/products/IntelligenceLayers";
 import { LAYERS, LAYER_FAQS, PRODUCT_LABELS } from "../data/orqyneLayers";
+import { AISummary } from "../components/seo/PageAnswers";
+import { SUMMARIES } from "../data/pageAnswers";
 
 const ORQYNE_SITE = "https://orgainse.live";
 
@@ -262,7 +264,7 @@ const Products = () => {
     <div className="min-h-screen bg-white text-slate-900 font-manrope antialiased" data-testid="products-page">
       <SEOHead
         title="ORQYNE: AI Project Management and Delivery Governance"
-        description="ORQYNE by Orgainse: AI project management and delivery governance software for IT services, software teams and business workflows, with nine Layers of Intelligence and AI agents that wait for a person to approve."
+        description="ORQYNE by Orgainse: AI project management and delivery governance software with nine Layers of Intelligence and AI agents that wait for approval."
         canonical="https://www.orgainse.com/products"
         keywords="ORQYNE, AI project management software, delivery governance software, project portfolio governance, RAID management, AI agents for project management, RAG knowledge, Canvas Business Management, guided pilot"
         structuredData={structuredData}
@@ -298,6 +300,7 @@ const Products = () => {
               <p className="mt-4 text-sm sm:text-base text-slate-600 max-w-2xl leading-relaxed">
                 Orgainse supports workflow mapping, configuration, import, onboarding, governance, and executive review, so customers are not left to configure a complex operating system alone.
               </p>
+              <AISummary text={SUMMARIES.products} className="mt-6" />
 
               <div className="mt-9 flex flex-wrap items-center gap-3">
                 <a

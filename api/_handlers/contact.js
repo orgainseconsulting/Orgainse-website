@@ -53,7 +53,7 @@ export default async function handler(req, res) {
 
     // Sanitize input data
     const sanitizedBody = sanitizeInput(req.body);
-    const { name, email, company, phone, service_type, message, leadType, team_size, operating_experience } = sanitizedBody;
+    const { name, email, company, phone, service_type, service_name, message, leadType, team_size, operating_experience } = sanitizedBody;
 
     // Enhanced validation
     if (!name || !email || !message) {
@@ -93,7 +93,7 @@ export default async function handler(req, res) {
       email: email.toLowerCase(), // Normalize email
       company: company || '',
       phone: phone || '',
-      service_type: service_type || '',
+      service_type: String(service_type || service_name || '').slice(0, 120),
       message: message,
       team_size: String(team_size || '').slice(0, 20),
       operating_experience: String(operating_experience || '').slice(0, 60),

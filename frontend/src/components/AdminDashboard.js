@@ -8,7 +8,8 @@ import NewsletterManager from './newsletter/NewsletterManager';
 import AdminUsersManager from './admin/AdminUsersManager';
 import AdminSettingsManager from './admin/AdminSettingsManager';
 import LeadDetailsPanel from './admin/LeadDetailsPanel';
-import { LayoutDashboard, FileText, Mail, Users, Settings, Briefcase } from 'lucide-react';
+import SearchHealthPanel from './admin/SearchHealthPanel';
+import { LayoutDashboard, FileText, Mail, Users, Settings, Briefcase, Search } from 'lucide-react';
 
 /**
  * Flatten a lead document so the table & CSV exports show human-readable
@@ -146,6 +147,7 @@ const AdminDashboard = () => {
   const [activeTab, setActiveTab] = useState('overview');
   const [page, setPage] = useState(1);
   const [expandedId, setExpandedId] = useState(null);
+  const [serviceFilter, setServiceFilter] = useState('all');
   const pageSize = 100;
 
   const fetchData = async () => {
@@ -418,7 +420,13 @@ const AdminDashboard = () => {
       }
     };
 
-    const tabData = getDataForTab();
+    const allTabData = getDataForTab();
+    const serviceNames = activeTab === 'service_inquiries'
+      ? [...new Set(allTabData.map((r) => r.service_type).filter(Boolean))].sort()
+      : [];
+    const tabData = activeTab === 'service_inquiries' && serviceFilter !== 'all'
+      ? allTabData.filter((r) => r.service_type === serviceFilter)
+      : allTabData;
     const currentTab = tabs.find(t => t.id === activeTab);
 
     return (
@@ -427,6 +435,19 @@ const AdminDashboard = () => {
           <div className="flex justify-between items-center">
             <h2 className="text-xl font-bold text-slate-900">{currentTab?.name}</h2>
             <div className="flex gap-2">
+              {activeTab === 'service_inquiries' && (
+                <select
+                  value={serviceFilter}
+                  onChange={(e) => { setServiceFilter(e.target.value); setExpandedId(null); }}
+                  data-testid="admin-service-filter"
+                  className="border border-slate-300 rounded-lg px-3 py-2 text-sm text-slate-700 bg-white"
+                >
+                  <option value="all">All services ({allTabData.length})</option>
+                  {serviceNames.map((s) => (
+                    <option key={s} value={s}>{s} ({allTabData.filter((r) => r.service_type === s).length})</option>
+                  ))}
+                </select>
+              )}
               <button
                 onClick={() => exportToCSV(tabData, activeTab, activeTab)}
                 className="bg-blue-600 text-white px-4 py-2 rounded-lg hover:bg-blue-700 transition-colors flex items-center"
@@ -625,6 +646,7 @@ const AdminDashboard = () => {
                 {section === 'blog' && 'Blog Post Management'}
                 {section === 'newsletter' && 'Newsletter Center'}
                 {section === 'careers' && 'Careers'}
+                {section === 'search' && 'Search Health'}
                 {section === 'users' && 'Admin Users'}
                 {section === 'settings' && 'Settings'}
               </h1>
@@ -633,6 +655,7 @@ const AdminDashboard = () => {
                 {section === 'blog' && 'Write, publish and manage blog articles'}
                 {section === 'newsletter' && 'Compose issues, manage subscribers, send branded emails'}
                 {section === 'careers' && 'Post, edit and publish open roles on the public careers page'}
+                {section === 'search' && 'See which pages are ready for search engines and AI answers, and what to fix'}
                 {section === 'users' && 'Invite teammates, reset passwords, manage access'}
                 {section === 'settings' && 'API keys, sender identity, and Book-a-Call hosts'}
               </p>
@@ -672,6 +695,7 @@ const AdminDashboard = () => {
               { id: 'blog', label: 'Blog Posts', icon: FileText, testid: 'admin-section-blog', show: true },
               { id: 'newsletter', label: 'Newsletter', icon: Mail, testid: 'admin-section-newsletter', show: true },
               { id: 'careers', label: 'Careers', icon: Briefcase, testid: 'admin-section-careers', show: true },
+              { id: 'search', label: 'Search Health', icon: Search, testid: 'admin-section-search', show: true },
               { id: 'users', label: 'Users', icon: Users, testid: 'admin-section-users', show: isSuper },
               { id: 'settings', label: 'Settings', icon: Settings, testid: 'admin-section-settings', show: isSuper },
             ].filter((s) => s.show).map(({ id, label, icon: Icon, testid }) => {
@@ -805,6 +829,12 @@ const AdminDashboard = () => {
         {section === 'careers' && (
           <div className="bg-white rounded-lg shadow mb-8 p-6">
             <CareersManager />
+          </div>
+        )}
+
+        {section === 'search' && (
+          <div className="bg-white rounded-lg shadow mb-8 p-6">
+            <SearchHealthPanel />
           </div>
         )}
 

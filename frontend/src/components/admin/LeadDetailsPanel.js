@@ -115,6 +115,8 @@ const SubmissionBlock = ({ lead, tabKey }) => {
       <Section title="Submission" icon={MessageSquare} testid={`lead-section-submission-${tabKey}`}>
         {lead.subject && <Row icon={LayoutList} label="Subject" value={lead.subject} />}
         {lead.service_type && <Row icon={LayoutList} label="Service" value={lead.service_type} />}
+        {lead.team_size && <Row icon={LayoutList} label="Team size" value={lead.team_size} />}
+        {lead.operating_experience && <Row icon={LayoutList} label="Operating experience" value={lead.operating_experience} />}
         <Row icon={MessageSquare} label="Message" value={lead.message || '—'} />
       </Section>
     );
